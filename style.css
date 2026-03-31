@@ -1,0 +1,8 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    border-bottom: 2px solid yellow;
+}
